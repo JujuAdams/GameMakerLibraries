@@ -243,3 +243,9 @@ see the [Contributing Guide](./CONTRIBUTING.md).
 [GML-OOP](https://github.com/Mtax-Development/GML-OOP)
 
 [GMS2_RPC](https://github.com/Mtax-Development/GMS2_RPC)
+
+[LiftKit](https://github.com/ovoid-ovvie/gm-liftkit)
+
+[LocalEyes](https://github.com/ovoid-ovvie/LocalEyes)
+
+[Continuum](https://github.com/ovoid-ovvie/gm-continuum)

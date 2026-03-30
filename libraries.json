@@ -393,6 +393,30 @@
       "description": "Discord Rich Presence Module for GameMaker Studio 2 IDE.",
       "authors": ["Mtax"],
       "tags": ["miscellaneous"]
+    },
+    {
+      "title": "LiftKit",
+      "url": "https://github.com/ovoid-ovvie/gm-liftkit",
+      "githubUrl": "https://github.com/ovoid-ovvie/gm-liftkit",
+      "description": "Expansive GML utility library with ~120 functions over 13 modules.",
+      "authors": ["ovoid-ovvie"],
+      "tags": ["miscellaneous"]
+    },
+    {
+      "title": "LocalEyes",
+      "url": "https://github.com/ovoid-ovvie/LocalEyes",
+      "githubUrl": "https://github.com/ovoid-ovvie/LocalEyes",
+      "description": "Localisation API with flat and nested key lookup, content-based fetching, per-language font management, and runtime language switching.",
+      "authors": ["ovoid-ovvie"],
+      "tags": ["text"]
+    },
+    {
+      "title": "Continuum",
+      "url": "https://github.com/ovoid-ovvie/gm-continuum",
+      "githubUrl": "https://github.com/ovoid-ovvie/gm-continuum",
+      "description": "Curve-driven interpolation system with automatic state management, completion callbacks, and mid-interpolation exception callbacks.",
+      "authors": ["ovoid-ovvie"],
+      "tags": ["miscellaneous"]
     }
   ],
   "authors": {
@@ -413,6 +437,11 @@
       "name": "Mtax",
       "github": "Mtax-Development",
       "discord": "Mtax#9787"
+    },
+    "ovoid-ovvie": {
+      "name": "Shiri Kahan",
+      "github": "ovoid-ovvie",
+      "website": "https://ovoid-ovvie.carrd.co"
     }
   }
 }
