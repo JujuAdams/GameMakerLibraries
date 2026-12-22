@@ -7,10 +7,6 @@
 
 <p align="center">A big ol' list of GameMaker libraries, extensions, tools etc.</p>
 
-<p align="center">
-  Come chat about GameMaker on the <a href="https://discord.gg/8krYCqr">Discord server</a>
-</p>
-
 ## Contributing
 
 To add or edit information about a GameMaker library,
